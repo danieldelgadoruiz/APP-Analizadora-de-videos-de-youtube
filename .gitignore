@@ -1,0 +1,10 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+
+# Secretos: nunca subir la API key a un repositorio
+.env
+
+# Temporales de la app
+_test_tmp/
